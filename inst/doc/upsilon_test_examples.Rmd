@@ -1,8 +1,9 @@
 ---
 title: "Upsilon test by example"
 author: 
-  - name: Xuye Luo and Mingzhou Song, New Mexico State University
-date: December 20, 2025
+  - name: Xuye Luo and Mingzhou Song
+    affiliation: New Mexico State University
+date: March 7, 2026
 output: rmarkdown::html_vignette
 vignette: >
   %\VignetteIndexEntry{Upsilon test by example}
@@ -20,9 +21,9 @@ knitr::opts_chunk$set(
 y.lab <- expression(- log[10]~italic(p)*plain(-value)) # "-Log10(p-value)"
 ```
 
-Here, we illustrate how the Upsilon test promote *dominant* function patterns among categorical variables, while most other tests of association favor *all* function patterns. This property makes the Upsilon test favor robust association patterns.
+Here, we illustrate how the Upsilon test promotes *dominant* function patterns among categorical variables, while most other tests of association favor *all* function patterns. This property makes the Upsilon test selective for only robust association patterns.
 
-We explain both differences and similarities between the Upsilon test and four other tests of association on the same contingency tables. They include three long established tests: Pearson's chi-squared test [@pearson1900], Woolf's *G*-Test [@woolf1957], and Fisher's exact test [@fisher1935], and the recent *U*-statistic permutation (USP) test [@berrett2020; @berrett2021].
+We compare the Upsilon test and four other tests of association by examples. Other tests include three long established tests: Pearson's chi-squared test [@pearson1900], Woolf's *G*-Test [@woolf1957], and Fisher's exact test [@fisher1935], and the recent *U*-statistic permutation (USP) test [@berrett2020; @berrett2021].
 
 The Upsilon test runs as fast as Pearson's chi-squared test and *G*-Test. Fisher's exact test is slow due to table enumeration. The USP test may consume many more CPU cycles than others due to the number of permutations required for *p*-value precision.
 
@@ -246,7 +247,7 @@ final_plot
 
 ## Robust to change in low expected count
 
-**Tables 5 and 6** are dominated by the 1 $\times$ 2 sub-table on the top-left. Both represent constant function patterns and are declared to be insignificant by the Upsilon test at similar *p*-values close to 1.0. The USP test also declared them insignificant. However, the tables differ in the last column with the entry at the bottom-right corner having low expected counts (given the marginals) of 2/63 and 3/63, respectively. Despite the two tables being highly similar except for the sparse last columns, the remaining tests consider them differ dramatically with **Table 5** being insignificant and **Table 6** being significant.
+**Tables 5 and 6** are dominated by the 1 $\times$ 2 sub-table on the top-left. Both represent constant function patterns and are declared to be insignificant by the Upsilon test at similar *p*-values close to 1.0. The USP test also declared them insignificant. However, the tables differ in column 3 with the bottom-right entry having low expected counts (given the marginals) of 2/63 and 3/63, respectively. Despite the two tables being highly similar except for the sparse last columns, the remaining tests consider them differ dramatically with **Table 5** being insignificant and **Table 6** being significant.
 
 This demonstrates that the Upsilon test is not swayed by the instability of small numbers; a tiny shift in count is insufficient to turn a pattern from non-function to function and vice versa.
 
@@ -518,6 +519,6 @@ p_bar
 
 ## How to cite this document
 
-Luo, Xuye, & Song, Mingzhou. (2025). Upsilon test by example. Vignettes, *Upsilon: Another Test of Association for Count Data*. R package.
+Luo, Xuye, & Song, Mingzhou. (2026). Upsilon test by example. Vignettes, *Upsilon: Another Test of Association for Count Data*. R package. https://doi.org/10.32614/CRAN.package.Upsilon
 
 ## References

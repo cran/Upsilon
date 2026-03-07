@@ -1,6 +1,6 @@
-baa892c67902d79b8b918468fd22db6b *DESCRIPTION
-a6d472295e49c671d9147247ad74eefd *NAMESPACE
-c1e8bd7241885f8445959e09fbf301c8 *NEWS.md
+93311d78698021fc4b622c493b24a7f6 *DESCRIPTION
+20af98d7d1154268bf7174b4eb1c0019 *NAMESPACE
+415ed29968b104f3e68ac2fb0e403cf5 *NEWS.md
 7daba97e80bfddbd1ced86df877648e5 *R/RcppExports.R
 24f795b597bb62ea4b9fdd121a8cf748 *R/fast.chisq.test.R
 2ae06accbadf0bdf52b05298dc3567c2 *R/fast.gtest.R
@@ -8,7 +8,7 @@ c1e8bd7241885f8445959e09fbf301c8 *NEWS.md
 00fee8617fcd700d43d13ea2148257d9 *R/modified.chisq.statistic.R
 7f235a8052941a5c0e37e5e34b42381b *R/modified.chisq.test.R
 d6209366f9714fdcc8da0003370ff7c0 *R/modified.gtest.R
-e673335bcc955c7a82a4b53dc42c3eb6 *R/plot_matrix.R
+62fc6a913ab4d6f28629f493481eb9ff *R/plot_matrix.R
 c80da8ecfb02f1fd76e13d0351714363 *R/table.to.vectors.R
 77e668123e7eafeec7dc95668c725ab1 *R/telescoped.chisq.plot.R
 5dc43dd035a3feddfe406df87ec086af *R/telescoped.chisq.test.R
@@ -21,12 +21,12 @@ ea6bc95d80a07f2438799c5cdf2e37b9 *R/upsilon.gof.statistic.R
 6ff335c6581a6e4910e792456577ee5d *R/upsilon.gof.test.R
 75f6dcdc824d441c36ed8c41f8b94855 *R/upsilon.statistic.R
 e69ff68a830d81437ae4145f4aa67437 *R/upsilon.test.R
-84a57076305573895b195b981bbaa807 *build/partial.rdb
+c9d5ae8ec1920ac4ee6e38b8c37f2ddc *build/partial.rdb
 28ea4086a30a31da4fc98c19aa0538d4 *build/vignette.rds
 d6068e5eae26885316486e6e4a221c9c *inst/REFERENCES.bib
 bb54a3401c42f0d251b87e916b81fd7b *inst/doc/upsilon_test_examples.R
-545904c9eb869a24a5fe368112198ca7 *inst/doc/upsilon_test_examples.Rmd
-66573ab1b893b6dd5d5371bc19331da0 *inst/doc/upsilon_test_examples.html
+7916479524896295c1ec23516fd62049 *inst/doc/upsilon_test_examples.Rmd
+a66207ef9a37a3ee992502a74f79c4ba *inst/doc/upsilon_test_examples.html
 fce0f86f9da3d91544685d0da6c0e263 *inst/include/Upsilon.h
 cad07e8d0fd6ea3f31c335e885dc62c4 *inst/include/Upsilon_RcppExports.h
 1e826df18c816eefafe81b4403315c6a *man/fast.chisq.test.Rd
@@ -35,13 +35,13 @@ a06d5d550e9825ba294282aa08f5db83 *man/fast.gtest.Rd
 ffa560dcb5c94f7097f5349bf855a623 *man/modified.chisq.statistic.Rd
 5ecf3db8fa3dcb3b28987243f7496c69 *man/modified.chisq.test.Rd
 2d4f87e100a2548ccfc299c88fe1abb8 *man/modified.gtest.Rd
-244b6d9d606e9300120606aea4fa90b4 *man/plot_matrix.Rd
+0aa7d931a2ab07458147073cf5694170 *man/plot_matrix.Rd
 a79a4ba081a9b1ff312fc18a6c7ada38 *man/table.to.vectors.Rd
 0ca7ecce5fa3e971c6e52551fb3d52b8 *man/upsilon.gof.statistic.Rd
 7783afe3938c5a1c0d13c02aa92d60c6 *man/upsilon.gof.test.Rd
 7cb960f574b65e8ea53b38dd81c523bf *man/upsilon.statistic.Rd
 854b6f881a5df4c42fde91cbc4165364 *man/upsilon.test.Rd
-aac175478d43d0da60e4e0cb4c2e941d *src/RcppExports.cpp
+4a918bc49f32a86485cf837f2442312f *src/RcppExports.cpp
 e0af6c9cab4da3855bccda294f2d2438 *src/chisq_cpp.cpp
 9011b4650f74a041f4002088540e6b21 *src/gtest_cpp.cpp
 66600e4ec202ff900c1ebba8983404c4 *src/modified_chisq_statistic_cpp.cpp
@@ -52,4 +52,4 @@ fee8414448a48f1eed8eedcef07e9d75 *src/upsilon_cpp.cpp
 948d6b293c0e74341a0c199777a50e99 *tests/testthat/test-all_test.R
 60f7cc0ca789d93d5b72a24e6116bc38 *vignettes/apa.csl
 b264bacc768d17c9aa8131e3a08843b6 *vignettes/references.bib
-545904c9eb869a24a5fe368112198ca7 *vignettes/upsilon_test_examples.Rmd
+7916479524896295c1ec23516fd62049 *vignettes/upsilon_test_examples.Rmd

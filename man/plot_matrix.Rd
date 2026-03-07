@@ -22,7 +22,8 @@ plot_matrix(
   color.by = c("column", "row", "global", "none"),
   number.size = 6,
   shape.by = c("column", "row", ""),
-  shapes = c(21, 22, 23, 24)
+  shapes = c(21, 22, 23, 24),
+  color.contrast = 1
 )
 }
 \arguments{
@@ -35,10 +36,10 @@ Defaults to \code{"Balloon plot"}.}
 color for entries (e.g., \code{"tomato"}, \code{"blue"}).}
 
 \item{s.min}{a numeric value specifying the minimum size
-of the shapes. Defaults to 5.}
+of the shapes. Defaults to \code{1}.}
 
 \item{s.max}{a numeric value specifying the maximum size
-of the shapes. Defaults to 30.}
+of the shapes. Defaults to \code{30}.}
 
 \item{x.axis}{a character vector for custom x-axis labels.
 If \code{NULL}, column names of \code{x} are used. 
@@ -68,8 +69,8 @@ scale the size of balloon: \code{"column"} (Default),
 \code{"row"}, \code{"global"}, or \code{"none"}.}
 
 \item{color.by}{a character string to specify how to
-scale the color of balloon: \code{"global"} (Default), 
-\code{"row"}, \code{"column"}, or \code{"none"}.}
+scale the color of balloon: \code{"column"} (Default), 
+\code{"row"}, \code{"global"}, or \code{"none"}.}
 
 \item{number.size}{a numeric value specifying the font
 size for text.}
@@ -78,7 +79,10 @@ size for text.}
 choose the shape of balloon: \code{"column"} (Default), 
 \code{"row"}, or \code{""} (none).}
 
-\item{shapes}{a character vector to specify shape codes.}
+\item{shapes}{a numeric vector to specify shape codes.}
+
+\item{color.contrast}{a numeric value between 0 and 1 to adjust 
+the lightness of the lowest values. Defaults to \code{1}.}
 }
 \value{
 A ggplot object.

@@ -1,8 +1,8 @@
 Package: Upsilon
 Type: Package
 Title: Another Test of Association for Count Data
-Version: 0.1.0
-Date: 2025-12-20
+Version: 0.1.1
+Date: 2026-03-07
 Authors@R: c(person(given = "Xuye",
                     family = "Luo",
                     role = c("aut"),
@@ -28,11 +28,11 @@ Description: The Upsilon test assesses association among
  useful in some contexts, the Upsilon test appeals to
  ranking association patterns not necessarily following
  same marginal distributions, such as in count data
- from DNA sequencing---an important modern scientific
- domain.
+ from DNA and RNA sequencing---a rapidly expanding frontier
+ in modern science.
 Encoding: UTF-8
 License: LGPL (>= 3)
-Imports: Rcpp (>= 1.0.8), Rdpack, ggplot2 (>= 3.4.0), reshape2, scales
+Imports: Rcpp (>= 1.0.8), Rdpack, ggplot2 (>= 3.4.0)
 RdMacros: Rdpack
 LinkingTo: Rcpp
 RoxygenNote: 7.3.3
@@ -41,9 +41,9 @@ Suggests: knitr, rmarkdown, testthat (>= 3.0.0), DescTools, USP, metan,
 VignetteBuilder: knitr
 Config/testthat/edition: 3
 NeedsCompilation: yes
-Packaged: 2025-12-20 13:50:51 UTC; joesong
+Packaged: 2026-03-07 12:54:01 UTC; joesong
 Author: Xuye Luo [aut],
   Joe Song [aut, cre] (ORCID: <https://orcid.org/0000-0002-6883-6547>)
 Maintainer: Joe Song <joemsong@nmsu.edu>
 Repository: CRAN
-Date/Publication: 2026-01-06 11:40:07 UTC
+Date/Publication: 2026-03-07 13:20:08 UTC

@@ -9,16 +9,24 @@ editor_options:
 
 # NEWS
 
+### Version 0.1.1
+
+2026-03-07
+
+1. Created version 0.1.1 from version 0.1.0
+1. [MINOR CHANGE] Edited the vignette 
+"Upsilon test by example".
+
 ### Version 0.1.0 (First public release)
 
 2025-12-20
 
-1. [MIINOR CHANGE] Commented out unnecessary `print()`
+1. [MINOR CHANGE] Commented out unnecessary `print()`
     and `cat()` function calls in 
     R/telescoped.chisq.plot.R, 
     R/telescoped.gtest.plot.R, and
     R/telescoped.upsilon.plot.R.
-1. [MIINOR CHANGE] Revised the package title 
+1. [MINOR CHANGE] Revised the package title 
     to "Another Test of Association for Count Data"
     from "Test of Association for Count Data"
 1. [IMPROVEMENT] The fast methods of tests now
@@ -36,7 +44,7 @@ editor_options:
   tested.
 1. [MINOR CHANGE] Updated documentation for 
 `modified.chisq.test()` and `modified.gtest()`. 
-1. [MIINOR CHANGE] Changed the package title 
+1. [MINOR CHANGE] Changed the package title 
     to "Test of Association for Count Data"
     from "Upsilon Test of Association for Count Data" 
     to deal with a complaint from CRAN check.
